@@ -3,7 +3,8 @@
 *English:* Home Assistant integration for K9SNTNL dog trailers: trailers and boxes as devices, temperature sensors,
 connectivity of sensors and trailer, and cameras (snapshots and live view). Install via the Home Assistant Marketplace
 (formerly HACS) as a custom repository, then pair with the code shown in the K9SNTNL app under
-*My account → Home Assistant*. Read-only.
+*My account → Home Assistant*. Read-only. K9SNTNL is an assistance system: it helps you look after your dogs
+but does not replace supervision, and timely delivery of values and alerts cannot be guaranteed.
 
 Zeigt deine K9SNTNL-Anhänger in Home Assistant an: jeder Anhänger und jede Box als Gerät, die Temperaturfühler
 als Sensoren, die Kameras mit Live-Bild und der Online-Status von Sensoren und Anhänger.
@@ -49,6 +50,14 @@ und nur, solange ein Dashboard mit der Kamera offen ist. Jedes Standbild kostet 
 Ein Dashboard, das rund um die Uhr offen ist (z. B. ein Wand-Tablet), holt also ständig Standbilder.
 
 Die Werte werden alle 30 Sekunden abgefragt.
+
+## Wichtig
+
+K9SNTNL ist ein **Assistenzsystem**: Es unterstützt bei der Aufsicht über die Hunde, ersetzt sie aber nicht.
+Ob und wann Werte und Warnungen ankommen, hängt von Mobilfunk und Strom im Anhänger, vom Internet und vom
+Betrieb deines Home Assistant ab. Eine rechtzeitige Zustellung kann nicht garantiert werden. Das gilt auch
+für eigene Automationen, die auf diese Werte reagieren (sie sehen neue Werte frühestens nach der nächsten
+Abfrage, also bis zu 30 Sekunden später).
 
 ## Entwicklung
 
